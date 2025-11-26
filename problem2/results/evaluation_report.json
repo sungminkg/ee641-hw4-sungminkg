@@ -1,0 +1,129 @@
+{
+    "summary": {
+        "overall_mean_reward": 25.819000000000003,
+        "overall_success_rate": 0.02,
+        "generalization_success_rate": 0.01,
+        "strategy": "unknown"
+    },
+    "detailed_results": {
+        "performance": {
+            "mean_reward": 25.819000000000003,
+            "reward_std": 42.78062340592994,
+            "success_rate": 0.02,
+            "avg_path_length_A": 49.17,
+            "avg_path_length_B": 49.17,
+            "avg_coordination_gap": 2.0,
+            "episodes_evaluated": 100
+        },
+        "communication": {
+            "magnitude": {
+                "mean_A": 0.8237633711099625,
+                "std_A": 0.060329644415368124,
+                "mean_B": 0.29892159314453604,
+                "std_B": 0.07941129178855642
+            },
+            "correlation_A_B": -0.27419639144049207,
+            "correlation_comm_distance_A": -0.15283971336246924,
+            "correlation_comm_distance_B": 0.1679580389508267,
+            "inferred_strategy": "unknown",
+            "num_samples": 1000
+        },
+        "generalization": {
+            "generalization_mean_reward": 16.731500000000004,
+            "generalization_success_rate": 0.01,
+            "per_config_stats": [
+                {
+                    "mean_reward": 24.294999999999998,
+                    "reward_std": 41.40502958578824,
+                    "success_rate": 0.0,
+                    "avg_path_length_A": 50.0,
+                    "avg_path_length_B": 50.0,
+                    "avg_coordination_gap": null,
+                    "episodes_evaluated": 20
+                },
+                {
+                    "mean_reward": 13.98,
+                    "reward_std": 35.38858007888985,
+                    "success_rate": 0.05,
+                    "avg_path_length_A": 47.95,
+                    "avg_path_length_B": 47.95,
+                    "avg_coordination_gap": 5.0,
+                    "episodes_evaluated": 20
+                },
+                {
+                    "mean_reward": 31.119999999999997,
+                    "reward_std": 47.10557928738378,
+                    "success_rate": 0.0,
+                    "avg_path_length_A": 50.0,
+                    "avg_path_length_B": 50.0,
+                    "avg_coordination_gap": null,
+                    "episodes_evaluated": 20
+                },
+                {
+                    "mean_reward": 0.04000000000000128,
+                    "reward_std": 21.968850675444987,
+                    "success_rate": 0.0,
+                    "avg_path_length_A": 50.0,
+                    "avg_path_length_B": 50.0,
+                    "avg_coordination_gap": null,
+                    "episodes_evaluated": 20
+                },
+                {
+                    "mean_reward": 5.8050000000000015,
+                    "reward_std": 29.149347762857403,
+                    "success_rate": 0.05,
+                    "avg_path_length_A": 47.8,
+                    "avg_path_length_B": 47.8,
+                    "avg_coordination_gap": 4.0,
+                    "episodes_evaluated": 20
+                },
+                {
+                    "mean_reward": 32.69500000000001,
+                    "reward_std": 43.05499361282034,
+                    "success_rate": 0.0,
+                    "avg_path_length_A": 50.0,
+                    "avg_path_length_B": 50.0,
+                    "avg_coordination_gap": null,
+                    "episodes_evaluated": 20
+                },
+                {
+                    "mean_reward": 19.044999999999998,
+                    "reward_std": 39.14388170582984,
+                    "success_rate": 0.0,
+                    "avg_path_length_A": 50.0,
+                    "avg_path_length_B": 50.0,
+                    "avg_coordination_gap": null,
+                    "episodes_evaluated": 20
+                },
+                {
+                    "mean_reward": 10.120000000000001,
+                    "reward_std": 35.99892498394917,
+                    "success_rate": 0.0,
+                    "avg_path_length_A": 50.0,
+                    "avg_path_length_B": 50.0,
+                    "avg_coordination_gap": null,
+                    "episodes_evaluated": 20
+                },
+                {
+                    "mean_reward": 23.035,
+                    "reward_std": 42.00669321667679,
+                    "success_rate": 0.0,
+                    "avg_path_length_A": 50.0,
+                    "avg_path_length_B": 50.0,
+                    "avg_coordination_gap": null,
+                    "episodes_evaluated": 20
+                },
+                {
+                    "mean_reward": 7.1800000000000015,
+                    "reward_std": 29.44945839909454,
+                    "success_rate": 0.0,
+                    "avg_path_length_A": 50.0,
+                    "avg_path_length_B": 50.0,
+                    "avg_coordination_gap": null,
+                    "episodes_evaluated": 20
+                }
+            ],
+            "num_test_configs": 10
+        }
+    }
+}
